@@ -1,0 +1,40 @@
+# 🎥 FUTURE_PE_01 – Prompt Engineering Task 1
+
+## 🧠 Topic
+**I Asked ChatGPT to Run My Day – Here’s What Happened**
+
+---
+
+## 🔍 About the Task
+This project is part of the **Future Interns Prompt Engineering Internship**.  
+I created a complete YouTube content package using AI – including a script, thumbnail, and AI-generated video.
+
+---
+
+## 🧩 Deliverables
+| File | Description |
+|------|--------------|
+| [FUTURE_PE_01_Task1_ChatGPT_Runs_My_Day.docx](./FUTURE_PE_01_Task1_ChatGPT_Runs_My_Day.docx) | Prompt Chain Documentation + Full Script |
+| [FUTURE_PE_01_Task1_ChatGPT_Runs_My_Day_Thumbnail.png](./FUTURE_PE_01_Task1_ChatGPT_Runs_My_Day_Thumbnail.png) | Thumbnail Mockup |
+| Final_Video.mp4 | AI-Generated YouTube Video |
+
+---
+
+## 🛠 Tools Used
+- **ChatGPT** – Prompt writing & script generation  
+- **Pictory** – AI video creation  
+- **Canva / DALL·E 3** – Thumbnail design  
+- **GitHub** – Task documentation  
+
+---
+
+## 🎯 Skills Gained
+✅ Prompt Chaining  
+✅ Script Formatting & Scene Breakdown  
+✅ Thumbnail Prompt Writing  
+✅ AI Video Storytelling  
+
+---
+
+## 🔗 LinkedIn Post
+I shared my learning journey. 
